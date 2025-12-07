@@ -1,4 +1,4 @@
-ARG version = "latest"
+ARG version="latest"
 FROM nginx:${version}
 
 LABEL mainteneur="Robert Teyemlong"
